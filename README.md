@@ -67,11 +67,16 @@ générées. À remplacer par les vraies photos HD de M. Lucas :
 
 ---
 
-## 3. Déploiement GitHub Pages
+## 3. Déploiement GitHub Pages — ✅ FAIT
 
-1. Créer un dépôt GitHub (public), pousser le **contenu de `site/`** à la racine du dépôt.
-2. Repo → **Settings → Pages** → Source : `Deploy from a branch`, branche `main`, dossier `/ (root)`.
-3. L'URL de preview est du type `https://<utilisateur>.github.io/<repo>/`.
+- Repo : **https://github.com/SprintAlex/abrasive-design-site** (public)
+- Preview en ligne : **https://sprintalex.github.io/abrasive-design-site/**
+- Les URL `canonical`/`og:url`/`sitemap`/`robots` sont déjà réglées sur cette adresse.
+- Le preview est en **`noindex`** (pages principales) pour ne pas polluer Google avec
+  une URL temporaire. À repasser en `index, follow` lors du passage au vrai domaine.
+
+Pour redéployer après une modif : `git add -A && git commit -m "..." && git push`
+(la branche `main` se reconstruit toute seule en ~1 min).
 
 > ⚠️ Tant que le client n'a pas payé/validé, on reste sur le sous-domaine `github.io`.
 > Ne pas brancher le domaine final du client avant accord.
@@ -86,18 +91,20 @@ générées. À remplacer par les vraies photos HD de M. Lucas :
 3. Chez le registrar (DNS) : ajouter un `CNAME` `www` → `<utilisateur>.github.io`, et les
    4 enregistrements `A` de GitHub Pages pour l'apex (`185.199.108-111.153`).
 4. Cocher **Enforce HTTPS**.
-5. **Remplacer partout** le placeholder `https://REMPLACER-DOMAINE` par le vrai domaine
-   dans : les balises `<link rel="canonical">` et `og:url` de chaque page HTML, le
-   `robots.txt` et le `sitemap.xml`. (Recherche/remplacement global.)
+5. **Remplacer partout** l'URL actuelle `https://sprintalex.github.io/abrasive-design-site`
+   par le vrai domaine dans : `<link rel="canonical">` et `og:url` de chaque page HTML,
+   `robots.txt`, `sitemap.xml` et le bloc `schema.org` de `index.html`. (Recherche/remplacement global.)
+6. **Repasser les pages principales en `index, follow`** (elles sont en `noindex` pour le preview) :
+   `index.html`, `realisations.html`, `savoir-faire.html`, `contact.html`.
 
 ---
 
 ## 5. À faire / à vérifier avant mise en ligne définitive
 
 - [ ] Coller la clé Web3Forms (section 1) — **sinon aucun lead ne remonte**.
-- [ ] Remplacer `https://REMPLACER-DOMAINE` par l'URL réelle (canonical, OG, sitemap, robots).
-- [ ] Vérifier le **code postal** : brief = `91000 Évry-Courcouronnes`, à confirmer avec le client
-      (rue Maryse Bastié côté Courcouronnes ⇒ possible `91080`).
+- [ ] Remplacer les **placeholders photos** par les vraies photos de M. Lucas (gallery = ses réalisations réelles, pas d'images IA sur le site de prod).
+- [ ] Au passage domaine : swap URL github.io → vrai domaine + `noindex`→`index` (section 4).
+- [ ] Vérifier le **code postal** : brief = `91000`, mais Google Maps résout l'adresse en **`91080`** → à confirmer avec le client.
 - [ ] Compléter les **mentions légales** (SIREN/SIRET, capital, RCS, TVA, e-mail).
 - [ ] Renseigner les **horaires** réels (placeholder « à confirmer » sur la page contact + schema).
 - [ ] Vérifier les **coordonnées GPS** du schema (`latitude`/`longitude` dans `index.html`).
