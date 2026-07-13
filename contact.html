@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & devis gratuit — menuisier sur mesure Évry-Courcouronnes | Abrasive Design</title>
+  <meta name="description" content="Contactez Abrasive Design, ébéniste à Évry-Courcouronnes. Demandez votre devis gratuit pour un meuble, un dressing, une cuisine ou un agencement sur mesure. Tél. 06 61 16 90 17.">
+  <link rel="canonical" href="https://sprintalex.github.io/abrasive-design-site/contact.html">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Contact & devis gratuit | Abrasive Design">
+  <meta property="og:description" content="Devis gratuit pour vos projets sur mesure en Essonne. Tél. 06 61 16 90 17.">
+  <meta property="og:url" content="https://sprintalex.github.io/abrasive-design-site/contact.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Abrasive Design, accueil"><b>Abrasive Design</b><span>Ébénisterie</span></a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="index.html" class="ulink">Accueil</a>
+        <a href="realisations.html" class="ulink">Réalisations</a>
+        <a href="savoir-faire.html" class="ulink">Savoir-faire</a>
+        <a href="contact.html" aria-current="page" class="ulink">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn--primary nav-cta">Devis gratuit</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Accueil</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="savoir-faire.html">Savoir-faire</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn--primary">Demander un devis</a>
+      <a href="tel:+33661169017" class="btn btn--ghost">06 61 16 90 17</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="index.html">Accueil</a> · Contact</p>
+        <h1>Demandez votre devis gratuit</h1>
+        <p class="lead">Décrivez votre projet en quelques lignes. Nous revenons vers vous rapidement pour en discuter et établir un devis, sans engagement.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-grid">
+        <!-- FORMULAIRE -->
+        <div class="reveal">
+          <form id="devis-form" novalidate>
+            <!-- Web3Forms : remplacer la valeur par votre clé publique (https://web3forms.com) -->
+            <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
+            <input type="hidden" name="subject" value="Nouvelle demande de devis — site Abrasive Design">
+            <input type="hidden" name="from_name" value="Site Abrasive Design">
+            <!-- Anti-spam honeypot -->
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="form-row">
+              <label for="name">Nom &amp; prénom</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-row">
+              <label for="phone">Téléphone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="form-row">
+              <label for="email">E-mail <span style="text-transform:none;letter-spacing:0">(facultatif)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email">
+            </div>
+            <div class="form-row">
+              <label for="project">Type de projet</label>
+              <select id="project" name="project">
+                <option value="">— Sélectionnez —</option>
+                <option>Meuble sur mesure</option>
+                <option>Dressing</option>
+                <option>Cuisine équipée</option>
+                <option>Bibliothèque</option>
+                <option>Agencement intérieur</option>
+                <option>Caisson acoustique</option>
+                <option>Autre / plusieurs</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">Votre projet</label>
+              <textarea id="message" name="message" placeholder="Dimensions, pièce, essences souhaitées, délais…" required></textarea>
+            </div>
+            <label class="form-consent">
+              <input type="checkbox" name="consent" required>
+              <span>J'accepte que mes informations soient utilisées pour être recontacté(e) au sujet de ma demande. Voir la <a href="confidentialite.html">politique de confidentialité</a>.</span>
+            </label>
+            <button type="submit" class="btn btn--primary">Envoyer ma demande</button>
+            <p class="form-note">Réponse rapide. Aucune donnée n'est revendue. Vous pouvez aussi nous appeler directement.</p>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- COORDONNÉES -->
+        <div class="contact-info reveal">
+          <dl>
+            <div>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+33661169017" class="ulink">06 61 16 90 17</a></dd>
+            </div>
+            <div>
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/33661169017?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20projet%20sur%20mesure." target="_blank" rel="noopener" class="ulink">Écrire sur WhatsApp</a></dd>
+            </div>
+            <div>
+              <dt>Atelier</dt>
+              <dd style="font-size:var(--step-0);font-family:var(--sans)">6 rue Maryse Bastié<br>91000 Évry-Courcouronnes</dd>
+            </div>
+            <div>
+              <dt>Horaires</dt>
+              <dd style="font-size:var(--step-0);font-family:var(--sans)">Du lundi au vendredi<br><span style="color:var(--ink-soft)">Horaires à confirmer</span></dd>
+            </div>
+            <div>
+              <dt>Zone d'intervention</dt>
+              <dd style="font-size:var(--step-0);font-family:var(--sans)">Évry-Courcouronnes, Essonne &amp; Île-de-France</dd>
+            </div>
+          </dl>
+          <div class="map-embed">
+            <iframe title="Localisation de l'atelier Abrasive Design à Évry-Courcouronnes" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=6%20rue%20Maryse%20Basti%C3%A9%2091000%20%C3%89vry-Courcouronnes&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><b>Abrasive Design</b></a>
+        <p>Ébénisterie et menuiserie sur mesure à Évry-Courcouronnes. Meubles, dressings, cuisines et agencements, façonnés à l'atelier.</p>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="savoir-faire.html">Savoir-faire</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+33661169017">06 61 16 90 17</a></li><li><a href="https://wa.me/33661169017" target="_blank" rel="noopener">WhatsApp</a></li><li>6 rue Maryse Bastié<br>91000 Évry-Courcouronnes</li></ul></div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> Abrasive Design — Tous droits réservés</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></span>
+    </div>
+  </footer>
+
+  <nav class="sticky-bar" aria-label="Actions rapides">
+    <a class="sb-call" href="tel:+33661169017"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler</a>
+    <a class="sb-quote" href="#devis-form">Devis gratuit</a>
+  </nav>
+  <a class="wa-float" href="https://wa.me/33661169017?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20projet%20sur%20mesure." target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.6.1-.2.3-.7 1-.8 1.1-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.4-3-.3-.5.3-.4.7-1.4.1-.2 0-.4 0-.5s-.6-1.5-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 5 4.3 2.5 1 2.5.7 3 .6.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.1-1.3-.1-.1-.3-.2-.6-.4zM12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.9.9-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg></a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
